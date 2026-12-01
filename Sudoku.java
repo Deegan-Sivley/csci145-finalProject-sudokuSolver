@@ -1,3 +1,5 @@
+//Keira Lee and Deegan Sivley
+
 import java.util.HashSet;
 
 public class Sudoku extends SudokuP{
@@ -178,9 +180,9 @@ public class Sudoku extends SudokuP{
 							{'.', '.', '.', '.', '.', '.', '.', '.', '.'},
 							{'.', '.', '.', '.', '.', '.', '.', '.', '.'},
 							{'.', '.', '.', '.', '.', '.', '.', '.', '.'}};
-		// System.out.println(toString(invalid));
-		// System.out.println("invalid: " + check(invalid));		//should print false
-		// System.out.println("unsolvable: " + solve(invalid));
+		//System.out.println(toString(invalid));
+		System.out.println("invalid: " + check(invalid));		//should print false
+		System.out.println("unsolvable: " + solve(invalid));
 		//the solvable one is from the easy nyt puzzle for 11/20/26 (these are always solvable)
 		//I will solve this today to prove it
 		char[][] solvable = {{'1', '7', '.', '.', '.', '2', '.', '5', '.'}, 
@@ -192,9 +194,9 @@ public class Sudoku extends SudokuP{
 							{'6', '2', '.', '.', '.', '8', '7', '.', '.'},
 							{'.', '8', '5', '2', '.', '.', '.', '.', '4'},
 							{'.', '.', '.', '5', '.', '4', '9', '.', '.'}};
-		//System.out.println(toString(solvable));
-		// System.out.println("valid: " + check(solvable));		//should print true
-		// System.out.println("solvable: " + solve(solvable));
+		System.out.println(toString(solvable));
+		System.out.println("valid: " + check(solvable));		//should print true
+		System.out.println("solvable: " + solve(solvable));
 
 		char[][] unsolvable = {{'1', '7', '6', '.', '.', '2', '.', '5', '.'}, 
 							{'.', '.', '2', '.', '4', '9', '.', '.', '6'},
@@ -205,8 +207,8 @@ public class Sudoku extends SudokuP{
 							{'6', '2', '.', '.', '.', '8', '7', '.', '.'},
 							{'.', '8', '5', '2', '.', '.', '.', '.', '4'},
 							{'.', '.', '.', '5', '.', '4', '9', '.', '.'}};
-		// System.out.println("valid: " + check(unsolvable));
-		// System.out.println("unsolvable: " + solve(unsolvable));
+		System.out.println("valid: " + check(unsolvable));
+		System.out.println("unsolvable: " + solve(unsolvable));
 
 		char[][] hard = {{'8', '.', '.', '.', '.', '3', '.', '.', '4'}, 
 						{'.', '.', '.', '.', '.', '.', '.', '7', '.'},
